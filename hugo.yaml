@@ -1,0 +1,20 @@
+baseURL: https://roowe.github.io/
+title: Roowe
+defaultContentLanguage: zh
+
+languages:
+  zh:
+    label: 简体中文
+    locale: zh-CN
+    params:
+      description: Roowe 的在线书稿和项目。
+
+params:
+  github_repo: https://github.com/roowe/roowe.github.io
+  ui:
+    preset: paper
+    dark_mode: true
+
+module:
+  imports:
+    - path: github.com/pgsty/oink

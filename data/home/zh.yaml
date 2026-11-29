@@ -1,0 +1,11 @@
+sections: [hero, cards]
+
+hero:
+  title: 公开项目
+
+cards:
+  columns: 2
+  items:
+    - title: GW-iPG · Gromov–Wasserstein 最优传输
+      desc: 非精确投影梯度法研究与复习
+      url: https://roowe.github.io/gw-ipg/
